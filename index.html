@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Infiny — Brand + Product Design Studio | Tamil Nadu, India</title>
+  <meta name="description" content="Design Infiny is a premium Brand + Product Design Studio based in Tamil Nadu, India. We craft brands, digital products, and visual experiences that help startups and businesses stand out and grow." />
+  <meta name="keywords" content="Branding Agency India, UX Design Studio, Package Design Agency, Product Design Studio, Creative Agency Chennai, Design Agency Tamil Nadu, Brand Identity Design" />
+  <meta name="author" content="Subash S — Design Infiny" />
+  <meta property="og:title" content="Design Infiny — Brand + Product Design Studio" />
+  <meta property="og:description" content="We craft brands, products, and digital experiences that help businesses stand out and grow." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="Favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Progress Bar -->
+<div id="progress-bar"></div>
+
+<!-- Custom Cursor -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- Back to Top -->
+<button id="back-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- ═══════════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════════════ -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-wrap">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <a href="#" class="nav-logo" aria-label="Design Infiny Home">
+        <img src="logo.png" alt="Design Infiny" class="nav-logo-img" />
+      </a>
+
+      <!-- Links — pushed right -->
+      <ul class="nav-links" role="list">
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#insights" class="nav-link">Insights</a></li>
+      </ul>
+
+      <!-- CTA -->
+      <div class="nav-actions">
+        <a href="#contact" class="nav-cta">
+          Book Free Call
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="nav-mobile" id="mobileNav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <a href="#services" class="mobile-nav-link">Services</a>
+  <a href="#work" class="mobile-nav-link">Work</a>
+  <a href="#process" class="mobile-nav-link">Process</a>
+  <a href="#about" class="mobile-nav-link">About</a>
+  <a href="#insights" class="mobile-nav-link">Insights</a>
+  <a href="#contact" class="mobile-nav-link" style="color:var(--c-accent-light)">Book a Call →</a>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════ -->
+<section class="hero" id="hero" aria-label="Hero section">
+  <div class="hero-bg">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-bg-glow"></div>
+    <div class="hero-bg-glow-2"></div>
+    <div class="hero-particle particle-1" style="top: 15%; left: 10%;"></div>
+    <div class="hero-particle particle-2" style="top: 25%; right: 15%;"></div>
+    <div class="hero-particle particle-3" style="bottom: 30%; left: 20%;"></div>
+    <div class="hero-particle particle-4" style="bottom: 20%; right: 25%;"></div>
+    <div class="hero-particle particle-5" style="top: 45%; left: 8%;"></div>
+    <div class="hero-particle particle-6" style="bottom: 40%; right: 10%;"></div>
+  </div>
+
+  <div class="container">
+    <div class="hero-inner-centered">
+      <div class="hero-tag">
+        <span class="hero-tag-dot"></span>
+        Brand + Product Design Studio · Tamil Nadu, India
+      </div>
+
+      <h1 class="hero-headline" id="hero-headline">
+        <span class="line"><span class="word">Design</span> <span class="word gradient-text">That</span></span>
+        <span class="line"><span class="word">Turns</span> <span class="word">Vision</span></span>
+        <span class="line"><span class="word">Into</span> <span class="word gradient-text">Reality.</span></span>
+      </h1>
+
+      <p class="hero-subline">
+        We craft brands, products, and digital experiences that help startups and businesses stand out, grow, and leave a lasting impression.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#contact" class="btn-primary" id="cta-book">
+          Book Free Consultation
+          <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#work" class="btn-ghost" id="cta-work">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10,8 16,12 10,16" fill="currentColor" stroke="none"/></svg>
+          View Work
+        </a>
+      </div>
+
+      <div class="hero-stats-centered">
+        <div class="hero-stat">
+          <div class="hero-stat-num">50+</div>
+          <div class="hero-stat-label">Projects Delivered</div>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">30+</div>
+          <div class="hero-stat-label">Happy Clients</div>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">5+</div>
+          <div class="hero-stat-label">Years Experience</div>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">100%</div>
+          <div class="hero-stat-label">Client Satisfaction</div>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <a href="#services" class="hero-scroll-link" aria-label="Scroll down to services">
+          <span class="hero-scroll-text">Learn more</span>
+          <svg class="hero-scroll-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="19 12 12 19 5 12"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     TRUSTED BY
+══════════════════════════════════════════════════ -->
+<section class="trusted" aria-label="Trusted by companies">
+  <p class="trusted-label">Trusted by founders & businesses across India</p>
+  <div class="marquee-track" id="marquee" aria-hidden="true">
+    <!-- Set 1 -->
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>MedCare Health</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>Luxe Retail Co.</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg></div>LaunchStack</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>PureBox India</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg></div>IdeaForge</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>BuildRight MSME</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>EduLeap</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>TechNova SaaS</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>GreenWave Eco</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>Orgo Foods</div>
+    <!-- Set 2 (duplicate for seamless loop) -->
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>MedCare Health</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>Luxe Retail Co.</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg></div>LaunchStack</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>PureBox India</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg></div>IdeaForge</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>BuildRight MSME</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>EduLeap</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>TechNova SaaS</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>GreenWave Eco</div>
+    <div class="trusted-logo"><div class="trusted-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>Orgo Foods</div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SERVICES
+══════════════════════════════════════════════════ -->
+<section class="section" id="services" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">⬡ What We Do</span>
+      <h2 class="section-title" id="services-heading">Premium Design <br /><span class="gradient-text">Solutions</span></h2>
+      <p class="section-subtitle">Every service is a strategic tool engineered to make your brand unforgettable and your business unstoppable.</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- Brand Identity -->
+      <div class="service-card reveal delay-1">
+        <div class="service-num">01</div>
+        <div class="service-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.47-1.125-.29-.289-.47-.687-.47-1.125a1.64 1.64 0 0 1 1.648-1.624h1.961c3.048 0 5.683-2.521 5.683-5.5C22 6.979 17.502 2 12 2z"/></svg>
+        </div>
+        <h3 class="service-title">Brand Identity</h3>
+        <p class="service-desc">We build brands from the ground up — crafting visual identities that tell your story, establish authority, and earn instant recognition.</p>
+        <div class="service-tags">
+          <span class="service-tag">Logo Design</span>
+          <span class="service-tag">Brand Strategy</span>
+          <span class="service-tag">Guidelines</span>
+          <span class="service-tag">Brand Systems</span>
+        </div>
+        <div class="service-arrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+      <!-- UX/UI Design -->
+      <div class="service-card featured reveal delay-2">
+        <div class="service-num">02</div>
+        <div class="service-icon-wrap" style="background:rgba(0,212,255,0.1);border-color:rgba(0,212,255,0.25)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        </div>
+        <h3 class="service-title">UX / UI Design</h3>
+        <p class="service-desc">Human-centered design that converts. We research, wireframe, prototype, and ship interfaces your users love to use.</p>
+        <div class="service-tags">
+          <span class="service-tag">Research</span>
+          <span class="service-tag">Wireframing</span>
+          <span class="service-tag">Prototyping</span>
+          <span class="service-tag">Design Systems</span>
+        </div>
+        <div class="service-arrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+      <!-- Web Design -->
+      <div class="service-card reveal delay-3">
+        <div class="service-num">03</div>
+        <div class="service-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3 class="service-title">Web Design</h3>
+        <p class="service-desc">High-converting websites and landing pages that blend stunning aesthetics with strategic conversion architecture.</p>
+        <div class="service-tags">
+          <span class="service-tag">Landing Pages</span>
+          <span class="service-tag">Corporate Sites</span>
+          <span class="service-tag">SaaS Websites</span>
+        </div>
+        <div class="service-arrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+      <!-- Packaging -->
+      <div class="service-card reveal delay-1">
+        <div class="service-num">04</div>
+        <div class="service-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        </div>
+        <h3 class="service-title">Packaging Design</h3>
+        <p class="service-desc">Packaging that sells itself on the shelf. From FMCG to premium retail, we design tactile experiences that communicate value instantly.</p>
+        <div class="service-tags">
+          <span class="service-tag">FMCG</span>
+          <span class="service-tag">Retail</span>
+          <span class="service-tag">Product Packaging</span>
+        </div>
+        <div class="service-arrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+      <!-- AI Design -->
+      <div class="service-card reveal delay-2">
+        <div class="service-num">05</div>
+        <div class="service-icon-wrap" style="background:rgba(0,212,255,0.1);border-color:rgba(0,212,255,0.2)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+        </div>
+        <h3 class="service-title">AI Design Automation</h3>
+        <p class="service-desc">Next-generation design workflows powered by AI. We build creative systems and agents that multiply your team's design velocity.</p>
+        <div class="service-tags">
+          <span class="service-tag">Design Workflows</span>
+          <span class="service-tag">Creative Systems</span>
+          <span class="service-tag">AI Agents</span>
+        </div>
+        <div class="service-arrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </div>
+      </div>
+
+      <!-- CTA Card -->
+      <div class="service-card reveal delay-3" style="display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:linear-gradient(135deg,rgba(103,61,255,0.15),rgba(139,111,255,0.05));border-color:rgba(103,61,255,0.25)">
+        <p style="font-size:var(--text-2xl);font-weight:800;color:var(--c-white);letter-spacing:-0.03em;line-height:1.2;margin-bottom:var(--space-4)">Not sure which service you need?</p>
+        <p style="font-size:var(--text-sm);color:var(--c-muted);margin-bottom:var(--space-6);line-height:1.7">Let's talk. A 30-minute call will help us find the right fit for your business.</p>
+        <a href="#contact" class="btn-primary" style="font-size:var(--text-sm)">
+          Book Free Strategy Call
+          <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     FEATURED WORK
+══════════════════════════════════════════════════ -->
+<section class="section" id="work" aria-labelledby="work-heading">
+  <div class="container">
+    <div class="work-header reveal">
+      <div>
+        <span class="section-label">◈ Case Studies</span>
+        <h2 class="section-title" id="work-heading">Featured <span class="gradient-text">Work</span></h2>
+      </div>
+      <a href="#contact" class="btn-ghost" style="white-space:nowrap">
+        All Projects
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="work-grid">
+      <!-- Large card -->
+      <div class="work-card work-card-large reveal-scale">
+        <div class="work-card-img work-bg-1 work-card-visual">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+            <div style="font-size:80px;opacity:0.7">🏥</div>
+            <div style="font-size:28px;font-weight:900;color:white;letter-spacing:-0.04em;opacity:0.9">MedCare</div>
+            <div style="font-size:13px;color:rgba(255,255,255,0.4);letter-spacing:0.1em;text-transform:uppercase">Brand Identity</div>
+          </div>
+        </div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-card-cat">Healthcare · Brand Identity</div>
+          <h3 class="work-card-title">MedCare Health Platform</h3>
+          <p class="work-card-desc">Complete brand overhaul for a healthcare startup — logo, visual identity, UI system, and patient-facing app design. Resulted in 3× user trust increase.</p>
+          <div class="work-card-tags">
+            <span class="work-tag">Brand Identity</span>
+            <span class="work-tag">UI Design</span>
+            <span class="work-tag">Design System</span>
+            <span class="work-tag">+200% Conversion</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="work-card reveal delay-1">
+        <div class="work-card-img work-bg-2 work-card-visual">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:12px">
+            <div style="font-size:56px;opacity:0.7">🚀</div>
+            <div style="font-size:20px;font-weight:900;color:white;letter-spacing:-0.04em;opacity:0.9">LaunchStack</div>
+          </div>
+        </div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-card-cat">SaaS · UX/UI Design</div>
+          <h3 class="work-card-title">LaunchStack SaaS Platform</h3>
+          <p class="work-card-desc">End-to-end UX/UI for a developer tools SaaS. Redesigned onboarding reducing drop-off by 60%.</p>
+          <div class="work-card-tags">
+            <span class="work-tag">UX Research</span>
+            <span class="work-tag">UI Design</span>
+            <span class="work-tag">−60% Drop-off</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="work-card reveal delay-2">
+        <div class="work-card-img work-bg-3 work-card-visual">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:12px">
+            <div style="font-size:56px;opacity:0.7">🍃</div>
+            <div style="font-size:20px;font-weight:900;color:white;letter-spacing:-0.04em;opacity:0.9">Orgo Foods</div>
+          </div>
+        </div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-card-cat">FMCG · Packaging Design</div>
+          <h3 class="work-card-title">Orgo Foods Packaging</h3>
+          <p class="work-card-desc">Premium packaging system for an organic food brand. Shelf sales increased 45% within first month post-launch.</p>
+          <div class="work-card-tags">
+            <span class="work-tag">Packaging</span>
+            <span class="work-tag">Brand Identity</span>
+            <span class="work-tag">+45% Sales</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="work-card reveal delay-3">
+        <div class="work-card-img work-bg-4 work-card-visual">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:12px">
+            <div style="font-size:56px;opacity:0.7">💡</div>
+            <div style="font-size:20px;font-weight:900;color:white;letter-spacing:-0.04em;opacity:0.9">IdeaForge</div>
+          </div>
+        </div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-card-cat">E-Commerce · Web Design</div>
+          <h3 class="work-card-title">IdeaForge E-Commerce</h3>
+          <p class="work-card-desc">Full web design + brand identity for a D2C startup. Conversion rate doubled in 90 days.</p>
+          <div class="work-card-tags">
+            <span class="work-tag">Web Design</span>
+            <span class="work-tag">Branding</span>
+            <span class="work-tag">2× Conversion</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     PROCESS
+══════════════════════════════════════════════════ -->
+<section class="section process" id="process" aria-labelledby="process-heading">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">⬡ How We Work</span>
+      <h2 class="section-title" id="process-heading">Our <span class="gradient-text">Process</span></h2>
+      <p class="section-subtitle" style="margin:0 auto">A systematic, battle-tested workflow that transforms your vision into a market-ready reality — on time, every time.</p>
+    </div>
+
+    <div class="process-steps" id="process-steps">
+      <div class="process-line-fill" id="process-line"></div>
+
+      <div class="process-step reveal delay-1" data-step="1">
+        <div class="process-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="process-step-num">1</span></div>
+        <div class="process-step-title">Discover</div>
+        <div class="process-step-desc">Understand your business, goals, and users</div>
+      </div>
+      <div class="process-step reveal delay-2" data-step="2">
+        <div class="process-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span class="process-step-num">2</span></div>
+        <div class="process-step-title">Research</div>
+        <div class="process-step-desc">Market analysis, competitor audit, user insights</div>
+      </div>
+      <div class="process-step reveal delay-3" data-step="3">
+        <div class="process-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg><span class="process-step-num">3</span></div>
+        <div class="process-step-title">Strategize</div>
+        <div class="process-step-desc">Define positioning, messaging, and design direction</div>
+      </div>
+      <div class="process-step reveal delay-4" data-step="4">
+        <div class="process-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg><span class="process-step-num">4</span></div>
+        <div class="process-step-title">Design</div>
+        <div class="process-step-desc">Create and iterate on high-fidelity deliverables</div>
+      </div>
+      <div class="process-step reveal delay-5" data-step="5">
+        <div class="process-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span class="process-step-num">5</span></div>
+        <div class="process-step-title">Validate</div>
+        <div class="process-step-desc">Test with real users and refine to perfection</div>
+      </div>
+      <div class="process-step reveal delay-1" data-step="6">
+        <div class="process-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg><span class="process-step-num">6</span></div>
+        <div class="process-step-title">Launch</div>
+        <div class="process-step-desc">Deploy with precision and measured rollout</div>
+      </div>
+      <div class="process-step reveal delay-2" data-step="7">
+        <div class="process-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg><span class="process-step-num">7</span></div>
+        <div class="process-step-title">Scale</div>
+        <div class="process-step-desc">Grow with data, iteration, and design evolution</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     WHY CHOOSE US
+══════════════════════════════════════════════════ -->
+<section class="section" id="why" aria-labelledby="why-heading">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <span class="section-label reveal">◈ Why Design Infiny</span>
+        <h2 class="section-title reveal" id="why-heading">Design Built for <span class="gradient-text">Business Impact</span></h2>
+        <p class="section-subtitle reveal">We don't just make things beautiful. Every pixel is a strategic decision. Every design is an investment in your growth.</p>
+
+        <div class="why-features">
+          <div class="why-card reveal delay-1">
+            <div class="why-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+            <div class="why-card-title">Strategy First</div>
+            <div class="why-card-desc">Design decisions rooted in business goals and user research, not just aesthetics.</div>
+          </div>
+          <div class="why-card reveal delay-2">
+            <div class="why-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <div class="why-card-title">Fast Execution</div>
+            <div class="why-card-desc">Agile workflow delivers production-ready design in weeks, not months.</div>
+          </div>
+          <div class="why-card reveal delay-3">
+            <div class="why-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <div class="why-card-title">User Centered</div>
+            <div class="why-card-desc">Deep empathy for end users translates to higher engagement and conversion.</div>
+          </div>
+          <div class="why-card reveal delay-4">
+            <div class="why-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></div>
+            <div class="why-card-title">AI Enhanced</div>
+            <div class="why-card-desc">AI-powered workflows mean faster iterations without compromising quality.</div>
+          </div>
+          <div class="why-card reveal delay-1">
+            <div class="why-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+            <div class="why-card-title">Startup Friendly</div>
+            <div class="why-card-desc">Flexible engagement models built for early-stage teams and lean budgets.</div>
+          </div>
+          <div class="why-card reveal delay-2">
+            <div class="why-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+            <div class="why-card-title">Business Focused</div>
+            <div class="why-card-desc">Every project is measured against real business KPIs and outcomes.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-stats">
+        <div class="why-stat reveal-scale delay-1">
+          <div class="why-stat-num">50+</div>
+          <div class="why-stat-label">Projects Delivered</div>
+        </div>
+        <div class="why-stat reveal-scale delay-2">
+          <div class="why-stat-num">30+</div>
+          <div class="why-stat-label">Happy Clients</div>
+        </div>
+        <div class="why-stat reveal-scale delay-3">
+          <div class="why-stat-num">5+</div>
+          <div class="why-stat-label">Years Experience</div>
+        </div>
+        <div class="why-stat reveal-scale delay-4">
+          <div class="why-stat-num">3×</div>
+          <div class="why-stat-label">Average ROI</div>
+        </div>
+        <div class="why-stat reveal-scale delay-1" style="grid-column:span 2;padding:var(--space-10)">
+          <div class="why-stat-num">100%</div>
+          <div class="why-stat-label">Client Retention Rate</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     INDUSTRIES
+══════════════════════════════════════════════════ -->
+<section class="section" id="industries" aria-labelledby="industries-heading">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <span class="section-label">⬡ Industries</span>
+      <h2 class="section-title" id="industries-heading">We Design Across <span class="gradient-text">Every Sector</span></h2>
+    </div>
+
+    <div class="industries-grid">
+      <div class="industry-card reveal delay-1">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg></div>
+        <div class="industry-name">Startups & SaaS</div>
+        <div class="industry-count">20+ Projects</div>
+      </div>
+      <div class="industry-card reveal delay-2">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <div class="industry-name">Healthcare</div>
+        <div class="industry-count">8+ Projects</div>
+      </div>
+      <div class="industry-card reveal delay-3">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+        <div class="industry-name">E-Commerce & Retail</div>
+        <div class="industry-count">10+ Projects</div>
+      </div>
+      <div class="industry-card reveal delay-4">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <div class="industry-name">MSMEs</div>
+        <div class="industry-count">15+ Projects</div>
+      </div>
+      <div class="industry-card reveal delay-5">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+        <div class="industry-name">Education & EdTech</div>
+        <div class="industry-count">6+ Projects</div>
+      </div>
+      <div class="industry-card reveal delay-1">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+        <div class="industry-name">FMCG & Food</div>
+        <div class="industry-count">8+ Projects</div>
+      </div>
+      <div class="industry-card reveal delay-2">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <div class="industry-name">Real Estate</div>
+        <div class="industry-count">5+ Projects</div>
+      </div>
+      <div class="industry-card reveal delay-3">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+        <div class="industry-name">Professional Services</div>
+        <div class="industry-count">7+ Projects</div>
+      </div>
+      <div class="industry-card reveal delay-4">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <div class="industry-name">FinTech</div>
+        <div class="industry-count">4+ Projects</div>
+      </div>
+      <div class="industry-card reveal delay-5">
+        <div class="industry-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></div>
+        <div class="industry-name">AI & Deep Tech</div>
+        <div class="industry-count">5+ Projects</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     FOUNDER SECTION
+══════════════════════════════════════════════════ -->
+<section class="section founder" id="about" aria-labelledby="founder-heading">
+  <div class="container">
+    <div class="founder-grid">
+      <div class="founder-image-wrap reveal-left">
+        <div class="founder-image" id="founder-img-wrap">
+          <img
+            src="subashnew.jpg"
+            alt="Subash S — Founder & Design Director of Design Infiny"
+            class="founder-photo"
+            id="founder-photo"
+            onerror="this.style.display='none';document.getElementById('founder-fallback').style.display='flex'"
+          />
+          <div class="founder-image-placeholder" id="founder-fallback" style="display:none">
+            <div class="founder-avatar-large">S</div>
+            <div style="text-align:center">
+              <div style="font-size:var(--text-xl);font-weight:800;color:var(--c-white);letter-spacing:-0.02em">Subash S</div>
+              <div style="font-size:var(--text-sm);color:var(--c-muted);margin-top:4px">Founder & Design Director</div>
+            </div>
+          </div>
+        </div>
+        <div class="founder-badge">
+          <div class="founder-badge-title">Subash S</div>
+          <div class="founder-badge-sub">Founder · Design Infiny</div>
+        </div>
+      </div>
+
+      <div class="reveal-right">
+        <span class="section-label">◈ The Founder</span>
+        <h2 class="section-title" id="founder-heading">Meet the Designer <span class="gradient-text">Behind Design Infiny</span></h2>
+
+        <p style="font-size:var(--text-base);color:var(--c-muted);line-height:1.85;margin-bottom:var(--space-4)">
+          My design journey started with a simple belief: <strong style="color:var(--c-text)">design is not decoration — it's strategy made visible.</strong>
+        </p>
+        <p style="font-size:var(--text-base);color:var(--c-muted);line-height:1.85;margin-bottom:var(--space-4)">
+          From mastering the fundamentals of visual design and branding, to diving deep into UX research and product thinking — I've spent years understanding what makes businesses grow through design.
+        </p>
+        <p style="font-size:var(--text-base);color:var(--c-muted);line-height:1.85">
+          Design Infiny was born from a desire to bring enterprise-quality design thinking to startups and businesses across India — making world-class design accessible, strategic, and results-driven.
+        </p>
+
+        <blockquote class="founder-quote">
+          "I don't just design logos or screens. I design the perception people have of your business."
+        </blockquote>
+
+        <div class="founder-skills">
+          <span class="founder-skill">Visual Design</span>
+          <span class="founder-skill">Branding</span>
+          <span class="founder-skill">UX/UI Design</span>
+          <span class="founder-skill">Product Design</span>
+          <span class="founder-skill">Packaging</span>
+          <span class="founder-skill">AI Workflows</span>
+          <span class="founder-skill">Design Strategy</span>
+          <span class="founder-skill">Problem Solving</span>
+        </div>
+
+        <div style="margin-top:var(--space-8)">
+          <a href="#contact" class="btn-primary">
+            Work With Subash
+            <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     INSIGHTS / BLOG
+══════════════════════════════════════════════════ -->
+<section class="section" id="insights" aria-labelledby="insights-heading">
+  <div class="container">
+    <div class="work-header reveal">
+      <div>
+        <span class="section-label">◈ Insights</span>
+        <h2 class="section-title" id="insights-heading">Design <span class="gradient-text">Perspectives</span></h2>
+      </div>
+      <a href="#" class="btn-ghost" style="white-space:nowrap">
+        All Articles
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="insights-grid">
+      <div class="insight-card insight-card-large reveal delay-1">
+        <div class="insight-img" style="aspect-ratio:16/8">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.5"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.47-1.125-.29-.289-.47-.687-.47-1.125a1.64 1.64 0 0 1 1.648-1.624h1.961c3.048 0 5.683-2.521 5.683-5.5C22 6.979 17.502 2 12 2z"/></svg>
+        </div>
+        <div class="insight-body">
+          <div class="insight-cat">Branding</div>
+          <h3 class="insight-title">Why Your Brand Is Losing Deals Before You Even Get on a Call</h3>
+          <p class="insight-desc">Your brand is your silent salesperson. Here's how a misaligned visual identity is costing you deals — and exactly what to fix first.</p>
+          <div class="insight-meta">
+            <span>Subash S</span>
+            <span>·</span>
+            <span>8 min read</span>
+            <span>·</span>
+            <span>Jun 2025</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="insight-card reveal delay-2">
+        <div class="insight-img">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.5"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        </div>
+        <div class="insight-body">
+          <div class="insight-cat">UX Design</div>
+          <h3 class="insight-title">The Onboarding Flow That Kills SaaS Products</h3>
+          <p class="insight-desc">Most SaaS products lose 70% of users in the first 3 days. Here's the UX formula that stops the bleed.</p>
+          <div class="insight-meta">
+            <span>5 min read</span>
+            <span>·</span>
+            <span>May 2025</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="insight-card reveal delay-3">
+        <div class="insight-img">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.5"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+        </div>
+        <div class="insight-body">
+          <div class="insight-cat">AI + Design</div>
+          <h3 class="insight-title">How AI is Changing the Design Workflow in 2025</h3>
+          <p class="insight-desc">AI won't replace designers. But designers using AI will replace those who don't.</p>
+          <div class="insight-meta">
+            <span>6 min read</span>
+            <span>·</span>
+            <span>Apr 2025</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════════════ -->
+<section class="section contact" id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-form-side">
+        <span class="section-label reveal">◈ Let's Connect</span>
+        <h2 class="section-title reveal" id="contact-heading" style="margin-bottom: var(--space-2);">Let's Build Something <span class="gradient-text">Exceptional</span></h2>
+        <p class="section-subtitle reveal" style="margin-bottom: var(--space-10);">Tell us about your project. We'll get back within 24 hours with a plan, not a pitch.</p>
+
+        <div class="contact-form reveal delay-1">
+          <form id="contact-form" novalidate>
+            <div class="form-group-simple">
+              <label class="form-label-simple" for="name">Name</label>
+              <input type="text" id="name" name="name" class="form-input-simple" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group-simple">
+              <label class="form-label-simple" for="email">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input-simple" placeholder="Enter your email" required />
+            </div>
+            <div class="form-group-simple">
+              <label class="form-label-simple" for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" class="form-input-simple" placeholder="Enter your phone number" />
+            </div>
+            <div class="form-group-simple">
+              <label class="form-label-simple" for="message">Message</label>
+              <textarea id="message" name="message" class="form-textarea-simple" placeholder="Hi there, I'm reaching out because I think we can collaborate..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit-simple" id="form-submit" style="width: 100%;">
+              <span id="submit-text">SEND MESSAGE</span>
+            </button>
+          </form>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div>
+          <img src="logo.png" alt="Design Infiny" class="footer-logo-img" />
+        </div>
+        <p class="footer-brand-tagline">
+          Brand + Product Design Studio based in Tamil Nadu, India. We transform ideas into experiences people remember.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" aria-label="LinkedIn">in</a>
+          <a href="#" class="footer-social" aria-label="Twitter/X">𝕏</a>
+          <a href="#" class="footer-social" aria-label="Instagram">ig</a>
+          <a href="#" class="footer-social" aria-label="Dribbble">⬡</a>
+          <a href="#" class="footer-social" aria-label="Behance">Be</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Services</div>
+        <div class="footer-links">
+          <a href="#services" class="footer-link">Brand Identity</a>
+          <a href="#services" class="footer-link">UX / UI Design</a>
+          <a href="#services" class="footer-link">Web Design</a>
+          <a href="#services" class="footer-link">Packaging Design</a>
+          <a href="#services" class="footer-link">AI Design Automation</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Company</div>
+        <div class="footer-links">
+          <a href="#about" class="footer-link">About Subash</a>
+          <a href="#work" class="footer-link">Featured Work</a>
+          <a href="#process" class="footer-link">Our Process</a>
+          <a href="#insights" class="footer-link">Insights</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Resources</div>
+        <div class="footer-links">
+          <a href="#insights" class="footer-link">Blog</a>
+          <a href="#faq" class="footer-link">FAQ</a>
+          <a href="#contact" class="footer-link">Book Free Call</a>
+          <a href="#" class="footer-link">Brand Audit</a>
+          <a href="#" class="footer-link">Design Checklist</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Design Infiny. All rights reserved. Made with ♥ in Tamil Nadu, India.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919442586414" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat with us on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script src="main.js"></script>
+</body>
+</html>
