@@ -1166,10 +1166,14 @@ body:has(button:hover) #cursor-ring { width: 56px; height: 56px; border-color: v
 
 /* ─── WHY US ──────────────────────────────────────────────── */
 .why-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-20);
-  align-items: center;
+  display: block;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.why-grid .section-subtitle {
+  margin: 0 auto var(--space-10) auto;
 }
 
 .why-features {
